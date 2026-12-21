@@ -1,0 +1,10 @@
+resources:
+  jobs:
+    retail_bronze_etl_job:
+      name: retail_bronze_etl_job
+      queue:
+        enabled: true
+      tasks:
+        - task_key: load_bronze
+          notebook_task:
+            notebook_path: "../(Clone) NB_Load_Sales_Bronze.ipynb"
